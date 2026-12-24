@@ -1,0 +1,6 @@
+{
+  "name": "BornoLocal AI",
+  "description": "An offline-first local AI assistant that understands Bengali and English, stores knowledge on your device, and learns new topics online when needed.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
